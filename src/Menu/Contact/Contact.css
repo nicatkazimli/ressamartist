@@ -3,14 +3,14 @@
   gap: 40px;
   padding: 60px 10%;
   backdrop-filter: blur(14px);
-  background: rgba(0, 0, 0, 0.2);
-  border-radius: 20px;
   box-shadow: 0 10px 40px rgba(0,0,0,0.6);
   color: #fff;
   flex-wrap: wrap;
+  background-image: url('https://i.pinimg.com/736x/68/01/67/6801677f15f6ab204de0289da4738471.jpg');
 }
 
 .contact-left, .contact-right {
+  background-image: url('https://i.pinimg.com/736x/68/01/67/6801677f15f6ab204de0289da4738471.jpg');
   flex: 1;
   padding: 25px;
   border: 1px solid rgba(255,255,255,0.2);
@@ -70,7 +70,6 @@ border-top-right-radius: 90px;
 .contact-buttons button:hover, .contact-buttons .whatsapp-btn:hover {
   transform: scale(1.05);
   box-shadow: 0 6px 18px rgba(0,0,0,0.5);
-  background: rgba(161, 255, 176, 0.4);
 }
 
 .submit-btn {
@@ -148,9 +147,11 @@ margin-left: -30px;
 }
 .contact-left{
     width: 320px;
+    margin-left: -5px;
 }
 .contact-right{
     width: 320px;
+    margin-left: -5px;
 }
 .contact-right input {
     width: 290px;

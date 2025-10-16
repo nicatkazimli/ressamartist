@@ -5,7 +5,6 @@ import "./Contact.css";
 const Contact = () => {
   return (
     <div className="contact-container">
-      {/* SOL PANEL */}
       <div className="contact-left">
         <h2>Əlaqə</h2>
         <p className="contact-text">

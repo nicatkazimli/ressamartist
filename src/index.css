@@ -18,7 +18,7 @@ a {
 
 @media (max-width: 768px) {
   body {
-  margin: 0;
+  margin-top: -5px;
   padding: 0;
   font-family: 'Segoe UI', sans-serif;
   background-image: url('https://i.pinimg.com/736x/68/01/67/6801677f15f6ab204de0289da4738471.jpg');
