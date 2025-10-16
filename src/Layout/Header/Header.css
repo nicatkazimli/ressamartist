@@ -1,0 +1,119 @@
+.header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+  height: 80px;
+}
+
+.nav {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem 5%;
+}
+
+.nav-left, .nav-right {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-left a, .nav-right a {
+  position: relative;
+  color: #fff;
+  transition: all 0.3s ease;
+  padding: 7px;
+  border-radius: 5px;
+  box-shadow: 8px 6px 4px 4px rgb(13, 79, 33);
+}
+
+.nav-left a:hover,
+.nav-right a:hover {
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.1);
+}
+
+.nav-left a::after,
+.nav-right a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background-color: #fdfdfd;
+  transition: width 0.3s ease;
+}
+
+.nav-left a:hover::after,
+.nav-right a:hover::after {
+  width: 100%;
+}
+
+.nav-center h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  padding: 7px;
+  border-radius: 5px;
+  box-shadow: 8px 6px 4px 4px rgb(13, 79, 33);
+}
+
+.mobile-menu-icon {
+  display: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+.mobile-sidebar {
+  position: fixed;
+  top: 0;
+  left: -220px; 
+  width: 200px;
+  height: 100%;
+  background: rgba(66, 90, 76, 0.95);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  padding-top: 80px;
+  transition: left 0.3s ease;
+  z-index: 2000;
+}
+
+.mobile-sidebar.open {
+  left: 0;
+}
+
+.mobile-sidebar a {
+  color: #fff;
+  padding: 15px 20px;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  transition: background 0.3s;
+}
+
+.mobile-sidebar a:hover {
+  background: rgba(161,255,176,0.2);
+}
+
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 1500;
+}
+
+@media (max-width: 768px) {
+  .nav-left, .nav-right {
+    display: none;
+  }
+  .mobile-menu-icon {
+    display: block;
+  }
+}

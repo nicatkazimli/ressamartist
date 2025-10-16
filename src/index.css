@@ -1,0 +1,31 @@
+/* index.css */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  background-image:  url('https://i.pinimg.com/736x/68/01/67/6801677f15f6ab204de0289da4738471.jpg');
+  background-size: contain;
+  background-position: center;
+  height: 100vh;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (max-width: 768px) {
+  body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('https://i.pinimg.com/736x/68/01/67/6801677f15f6ab204de0289da4738471.jpg');
+  background-size: contain;
+  height: 110vh;
+  color: #fff;
+  background-repeat: no-repeat;
+  
+}
+}

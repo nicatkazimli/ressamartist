@@ -1,0 +1,165 @@
+.contact-container {
+  display: flex;
+  gap: 40px;
+  padding: 60px 10%;
+  backdrop-filter: blur(14px);
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  color: #fff;
+  flex-wrap: wrap;
+}
+
+.contact-left, .contact-right {
+  flex: 1;
+  padding: 25px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  box-shadow: 8px 6px 4px 4px rgb(13, 79, 33);
+  border-bottom-left-radius: 90px;
+border-top-right-radius: 90px;
+}
+
+.contact-left h2, .contact-right h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+.contact-left h2:hover, .contact-right h2:hover {
+  color: #a1ffb0;
+}
+
+.contact-text {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+.contact-right{
+    width: 450px;
+}
+
+.info-item .icon {
+  color: #4caf71;
+  flex-shrink: 0;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.contact-buttons button, .contact-buttons .whatsapp-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+.contact-buttons button:hover, .contact-buttons .whatsapp-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+  background: rgba(161, 255, 176, 0.4);
+}
+
+.submit-btn {
+  background: #4caf71;
+  color: #fff;
+}
+
+.whatsapp-btn {
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+  display: inline-block;
+}
+
+.contact-right input, .contact-right textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.9);
+  color: #000;
+  width: 517px;}
+
+.social-icons {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  font-size: 1rem;
+  text-decoration: none;
+  color: #000;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: all 0.3s;
+  background: rgba(255,255,255,0.2);
+}
+
+.social-icons a:hover {
+  background: rgba(161, 255, 176, 0.2);
+  transform: scale(1.1);
+}
+
+.social-icons a::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.social-icons a:hover::after {
+  opacity: 1;
+}
+
+@media (max-width: 900px) {
+  .contact-container { flex-direction: column; gap: 25px;
+margin-left: -30px;
+}
+.contact-left{
+    width: 320px;
+}
+.contact-right{
+    width: 320px;
+}
+.contact-right input {
+    width: 290px;
+}
+.contact-right textarea {
+    width: 290px;
+}
+.contact-buttons{
+    width: 315px;
+}
+
+}
