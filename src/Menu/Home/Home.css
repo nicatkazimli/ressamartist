@@ -52,7 +52,7 @@ border-top-right-radius: 90px;
 .right-text {
     
         border-bottom-left-radius: 90px;
-border-top-right-radius: 75px;
+border-top-right-radius: 70px;
     box-shadow: 8px 6px 4px 4px rgb(13, 79, 33);
   flex: 1;
 
@@ -166,14 +166,14 @@ border-top-right-radius: 70px;
 }
 
 .right-text {
-  max-width: 500px;
+  max-width: 510px;
   color: white;
   font-size: 1rem;
   line-height: 1;
 }
 .right-text p{
     margin-left: -40px;
-    padding: 8px;
+    padding: 3px;
 }
 
 
